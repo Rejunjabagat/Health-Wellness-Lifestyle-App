@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> 2aaa818993a84bbab00cc9ec4d1ee1038c35f77d
   {
       "name": "Health Wellness Lifestyle App",
       "version": "0.1.0",
@@ -55,10 +59,17 @@
           "@vitejs/plugin-react-swc": "^3.10.2",
           "vite": "6.3.5"
       },
+<<<<<<< HEAD
      "scripts": {
   "dev": "vite",
   "build": "tsc && vite build",
   "preview": "vite preview",
   "start": "vite preview --port 3000"
          }
+=======
+      "scripts": {
+          "dev": "vite",
+          "build": "vite build"
+      }
+>>>>>>> 2aaa818993a84bbab00cc9ec4d1ee1038c35f77d
   }
